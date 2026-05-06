@@ -1,0 +1,40 @@
+# Build output
+target/
+build/
+out/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/private/
+nb-configuration.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime data — never commit user data, log files, or generated reports
+data/*.txt
+data/*.bin
+data/*.csv
+data/reports/
+!data/seed/
+
+# Secrets — NEVER commit
+src/main/resources/app.properties
+.env
+
+# Logs
+*.log
+
+# Maven wrapper download cache
+.mvn/wrapper/maven-wrapper.properties

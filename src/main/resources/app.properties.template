@@ -1,0 +1,24 @@
+# --- Course Recovery System configuration ----------------------------------
+# Copy this file to app.properties and fill in your local values.
+# app.properties is .gitignored — never commit real credentials.
+
+# Where flat-file data is stored (relative to the working directory)
+data.directory=data
+
+# SMTP server for email notifications (default: Gmail)
+mail.smtp.host=smtp.gmail.com
+mail.smtp.port=587
+mail.smtp.auth=true
+mail.smtp.starttls.enable=true
+
+# Sender credentials — use a Gmail App Password (NOT your real password):
+# https://myaccount.google.com/apppasswords
+mail.username=YOUR_EMAIL@gmail.com
+mail.password=YOUR_APP_PASSWORD
+
+# When set to "true", emails are not actually sent — they're written to data/email_outbox.log.
+# Useful for local development / tests.
+mail.dry-run=true
+
+# Password hashing iterations (PBKDF2-HMAC-SHA256). Higher = slower & more secure.
+security.pbkdf2.iterations=120000
